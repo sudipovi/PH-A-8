@@ -24,8 +24,8 @@ const Banner = () => {
       <figure mb-0>
         <img src={bannerImg} alt="" />
       </figure>
-      <div className="bg-purple-600 w-[100%] h-[280px] mt-[-25px] py-5">
-        <p className="text-4xl font-bold">Trusted by Millions, Built for You</p>
+      <div className="bg-purple-600 w-[100%] h-[280px] mt-[-25px] py-10 text-white">
+        <p className="text-5xl font-bold">Trusted by Millions, Built for You</p>
         <div className="flex justify-around mt-10">
           <div>
             <p>Total Downloads</p>
