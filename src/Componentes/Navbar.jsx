@@ -3,9 +3,18 @@ import { Link } from "react-router";
 
 const Navbar = () => {
 const links = <>
-    <li className="m-2">Home</li>
-    <li className="m-2">Apps</li>
-    <li className="m-2">Installation</li>
+    <Link to='/'>
+      <li className="m-3">Home</li>
+    </Link>
+
+    <Link to='/app'>
+      <li className="m-3">Apps</li>
+    </Link>
+
+    <Link to='/install'>
+      <li className="m-3">Installation</li>
+    </Link>
+    
 </>
 
 

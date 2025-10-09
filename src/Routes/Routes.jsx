@@ -4,6 +4,8 @@ import Root from "../Root/Root";
 import ErrorPage from "../Pages/ErrorPage";
 import Home from "../Pages/Home";
 import AppPage from "../Pages/AppPage";
+import InstallPage from "../Pages/InstallPage";
+import AppDetails from "../Pages/AppDetails";
 
 export const router = createBrowserRouter([
   {
@@ -20,6 +22,15 @@ export const router = createBrowserRouter([
       {
         path:"/app",
         Component: AppPage,
+      },
+      {
+        path:"/install",
+        Component: InstallPage,
+      },
+      {
+        path:"/appDetails/:id",
+        loader: ()=> fetch('/App.json'),
+        Component: AppDetails,
       }
     ],
   },

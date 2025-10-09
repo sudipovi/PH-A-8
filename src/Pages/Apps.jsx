@@ -1,5 +1,6 @@
 import React, { Suspense } from 'react';
 import App from './App';
+import { Link } from 'react-router';
 
 const Apps = ({data}) => {
     // const [allApps, setAllApps] = useState([]);
@@ -11,8 +12,14 @@ const Apps = ({data}) => {
     //         setAllApps(data);
     //     })
     // },[])
+    const seeMore =<>
+        <Link to='/app'>
+            <button className="btn btn-primary">See More</button>
+        </Link>
+    </>
 
     return (
+    
         <div className='container mx-auto mb-9'>
             <div className='mb-9'>
                 <h1 className='font-bold text-5xl mb-3'>Treanding Apps</h1>
@@ -25,6 +32,10 @@ const Apps = ({data}) => {
                         data.map((singleApp)=><App key={singleApp.id} singleApp={singleApp}></App>)
                     }
                 </Suspense>
+            </div>
+
+            <div className='mt-9'>
+                    {seeMore}
             </div>
             
         </div>

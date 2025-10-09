@@ -1,12 +1,12 @@
 [
   {
-    "image": "./src/assets/demo-app (1).webp",
+    "image": "/src/assets/demo-app (1).webp",
     "title": "FitTrack",
     "companyName": "Healthify Ltd",
     "id": 1,
     "description": "Track your fitness goals, monitor calories, and stay motivated with personalized workout plans.",
     "size": 48,
-    "reviews": 25000,
+    "reviews": 25,
     "ratingAvg": 4.6,
     "downloads": 12,
     "ratings": [
@@ -18,13 +18,13 @@
     ]
   },
   {
-    "image": "./src/assets/demo-app (2).webp",
+    "image": "/src/assets/demo-app (2).webp",
     "title": "EduLearn",
     "companyName": "SmartEdu Inc",
     "id": 2,
     "description": "Interactive learning platform for students with video lessons, quizzes, and progress tracking.",
     "size": 95,
-    "reviews": 38000,
+    "reviews": 38,
     "ratingAvg": 4.3,
     "downloads": 25,
     "ratings": [
@@ -36,13 +36,13 @@
     ]
   },
   {
-    "image": "./src/assets/demo-app (3).webp",
+    "image": "/src/assets/demo-app (3).webp",
     "title": "PhotoMagic",
     "companyName": "PixPro Studio",
     "id": 3,
     "description": "AI-powered photo editing app with filters, background remover, and portrait enhancer.",
     "size": 72,
-    "reviews": 150000,
+    "reviews": 15,
     "ratingAvg": 4.8,
     "downloads": 80,
     "ratings": [
@@ -54,13 +54,13 @@
     ]
   },
   {
-    "image": "./src/assets/demo-app (4).webp",
+    "image": "/src/assets/demo-app (4).webp",
     "title": "FoodBuddy",
     "companyName": "TasteTech",
     "id": 4,
     "description": "Find and order from your favorite restaurants with fast delivery and exclusive offers.",
     "size": 58,
-    "reviews": 87000,
+    "reviews": 87,
     "ratingAvg": 4.2,
     "downloads": 52,
     "ratings": [
@@ -72,13 +72,13 @@
     ]
   },
   {
-    "image": "./src/assets/demo-app (5).webp",
+    "image": "/src/assets/demo-app (5).webp",
     "title": "TravelMate",
     "companyName": "WanderWorld",
     "id": 5,
     "description": "Plan your trips, discover new destinations, and manage bookings in one convenient app.",
     "size": 102,
-    "reviews": 32000,
+    "reviews": 32,
     "ratingAvg": 4.4,
     "downloads": 190,
     "ratings": [
@@ -90,13 +90,13 @@
     ]
   },
   {
-    "image": "./src/assets/demo-app (6).webp",
+    "image": "/src/assets/demo-app (6).webp",
     "title": "BudgetEase",
     "companyName": "FinSmart Co",
     "id": 6,
     "description": "Personal finance manager that helps track expenses, set budgets, and save more.",
     "size": 44,
-    "reviews": 18000,
+    "reviews": 18,
     "ratingAvg": 4.5,
     "downloads": 95,
     "ratings": [
@@ -108,13 +108,13 @@
     ]
   },
   {
-    "image": "./src/assets/demo-app (1).webp",
+    "image": "/src/assets/demo-app (1).webp",
     "title": "NoteFlow",
     "companyName": "CloudSync Labs",
     "id": 7,
     "description": "Seamless note-taking app with cloud sync, markdown support, and offline access.",
     "size": 39,
-    "reviews": 27000,
+    "reviews": 27,
     "ratingAvg": 4.7,
     "downloads": 140,
     "ratings": [
@@ -126,13 +126,13 @@
     ]
   },
   {
-    "image": "./src/assets/demo-app (2).webp",
+    "image": "/src/assets/demo-app (2).webp",
     "title": "MindEase",
     "companyName": "Wellness Works",
     "id": 8,
     "description": "Meditation and mindfulness app designed to reduce stress and improve sleep quality.",
     "size": 67,
-    "reviews": 56000,
+    "reviews": 56,
     "ratingAvg": 4.8,
     "downloads": 430,
     "ratings": [
@@ -144,13 +144,13 @@
     ]
   },
   {
-    "image": "./src/assets/demo-app (3).webp",
+    "image": "/src/assets/demo-app (3).webp",
     "title": "ShopZone",
     "companyName": "eTrade Global",
     "id": 9,
     "description": "Shop your favorite brands online with exclusive discounts and easy checkout options.",
     "size": 81,
-    "reviews": 110000,
+    "reviews": 11,
     "ratingAvg": 4.1,
     "downloads": 100,
     "ratings": [
@@ -162,13 +162,13 @@
     ]
   },
   {
-    "image": "./src/assets/demo-app (4).webp",
+    "image": "/src/assets/demo-app (4).webp",
     "title": "GameHub",
     "companyName": "PixelPlay Studios",
     "id": 10,
     "description": "Discover, play, and compete in hundreds of mini-games with global leaderboards.",
     "size": 120,
-    "reviews": 76000,
+    "reviews": 76,
     "ratingAvg": 4.6,
     "downloads": 600,
     "ratings": [
@@ -180,13 +180,13 @@
     ]
   },
   {
-    "image": "./src/assets/demo-app (5).webp",
+    "image": "/src/assets/demo-app (5).webp",
     "title": "CookBook Pro",
     "companyName": "KitchenCraft",
     "id": 11,
     "description": "Thousands of recipes, step-by-step guides, and meal planning tools for food lovers.",
     "size": 77,
-    "reviews": 39000,
+    "reviews": 39,
     "ratingAvg": 4.5,
     "downloads": 22,
     "ratings": [
@@ -198,13 +198,13 @@
     ]
   },
   {
-    "image": "./src/assets/demo-app (6).webp",
+    "image": "/src/assets/demo-app (6).webp",
     "title": "Weatherly",
     "companyName": "SkyView Technologies",
     "id": 12,
     "description": "Accurate weather forecasts, storm alerts, and radar maps for any location worldwide.",
     "size": 54,
-    "reviews": 43000,
+    "reviews": 43,
     "ratingAvg": 4.4,
     "downloads": 31,
     "ratings": [
