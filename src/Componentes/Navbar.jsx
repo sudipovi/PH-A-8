@@ -11,7 +11,7 @@ const links = <>
       <li className="m-3">Apps</li>
     </Link>
 
-    <Link to='/install'>
+    <Link to='/installedApps'>
       <li className="m-3">Installation</li>
     </Link>
     

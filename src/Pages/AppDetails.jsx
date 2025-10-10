@@ -62,7 +62,7 @@ const AppDetails = () => {
             </div>
           </div>
           <div>
-            <button className="btn btn-success text-white">
+            <button onClick={()=>handleInstall(id)} className="btn btn-success text-white">
               Install now ({size}MB)
             </button>
           </div>

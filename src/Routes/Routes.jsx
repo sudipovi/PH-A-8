@@ -24,7 +24,8 @@ export const router = createBrowserRouter([
         Component: AppPage,
       },
       {
-        path:"/install",
+        path:"/installedApps",
+        loader: ()=> fetch('/App.json'),
         Component: InstallPage,
       },
       {
